@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21c3e07c-682d-4ea4-9d58-605e4289f2e7">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21c3e07c-682d-4ea4-9d58-605e4289f2e7">
   <producedTypes>
     <objectType typeId="2ff14c2d-0d40-4d90-a46d-b5f5c10cc906" valueTypeId="a60f6c3c-abec-4d7c-ba9e-efe54a57566b"/>
     <refType typeId="fd141fd1-2bd2-432b-961e-1a359a555848" valueTypeId="7d36d051-17de-4f03-9f26-c13bae731d14"/>
@@ -30,4 +30,19 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="ab6e6ec1-7711-4b0c-932c-feb58e2622dd">
+    <name>МаркаАвто</name>
+    <synonym>
+      <key>ru</key>
+      <value>Марка авто</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.МаркиАвто</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
