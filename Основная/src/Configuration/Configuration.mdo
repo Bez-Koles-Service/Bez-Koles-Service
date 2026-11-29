@@ -52,6 +52,7 @@
   <catalogs>Catalog.МоделиАвто</catalogs>
   <catalogs>Catalog.Работы</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Должности</catalogs>
   <documents>Document.Калькуляция</documents>
   <enums>Enum.ТипВладельца</enums>
   <informationRegisters>InformationRegister.СтоимостьНормаЧаса</informationRegisters>

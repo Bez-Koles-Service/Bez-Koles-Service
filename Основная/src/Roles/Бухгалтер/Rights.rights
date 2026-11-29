@@ -77,6 +77,10 @@
 	<object>
 		<name>InformationRegister.СтоимостьНормаЧаса.Resource.Стоимость</name>
 		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
 			<name>Edit</name>
 			<value>false</value>
 		</right>
@@ -143,6 +147,10 @@
 	</object>
 	<object>
 		<name>InformationRegister.СтоимостьНормаЧаса</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>Update</name>
 			<value>false</value>
