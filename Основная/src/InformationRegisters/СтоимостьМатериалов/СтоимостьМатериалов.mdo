@@ -17,7 +17,7 @@
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>
   <defaultRecordForm>InformationRegister.СтоимостьМатериалов.Form.ФормаЗаписи</defaultRecordForm>
-  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
   <dataLockControlMode>Managed</dataLockControlMode>
   <resources uuid="7c932be8-546d-4020-b342-4a2c431c9fa7">
     <name>Стоимость</name>
