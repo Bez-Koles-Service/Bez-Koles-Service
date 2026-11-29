@@ -17,7 +17,7 @@
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>
   <defaultRecordForm>InformationRegister.СтоимостьНормаЧаса.Form.ФормаЗаписи</defaultRecordForm>
-  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
   <dataLockControlMode>Managed</dataLockControlMode>
   <resources uuid="394d382b-f2c6-4c10-be35-00bca59e7195">
     <name>Стоимость</name>

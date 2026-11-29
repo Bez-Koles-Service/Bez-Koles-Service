@@ -30,6 +30,7 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <defaultChoiceForm>Catalog.Автомобили.Form.ФормаВыбора</defaultChoiceForm>
   <attributes uuid="64b6400f-f405-42c1-a5f3-eea944903bca">
     <name>Госномер</name>
     <synonym>
@@ -223,4 +224,11 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="a6413f6b-a0fa-4fe1-b906-f8524ec4f100">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+  </forms>
 </mdclass:Catalog>

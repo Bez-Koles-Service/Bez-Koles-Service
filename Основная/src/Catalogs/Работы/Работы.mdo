@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3917dce-f9fa-448e-9943-21df7e23bf13">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b3917dce-f9fa-448e-9943-21df7e23bf13">
   <producedTypes>
     <objectType typeId="75bcb4f7-309b-4826-9ef4-146b11cc8b8f" valueTypeId="58a22db4-c528-4424-97fd-b89577b20f2e"/>
     <refType typeId="f80f6575-e08e-4a5a-ab9c-0292c4c8a835" valueTypeId="4705e6ac-1bf4-48ef-8f09-6cd7fd49a4bc"/>
@@ -19,10 +19,18 @@
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Работа</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Работы</value>
+  </listPresentation>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeLength>9</codeLength>
-  <descriptionLength>25</descriptionLength>
+  <descriptionLength>100</descriptionLength>
   <codeType>String</codeType>
   <codeAllowedLength>Variable</codeAllowedLength>
   <checkUnique>true</checkUnique>
@@ -30,4 +38,91 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="7c403d24-0bca-456c-9637-436ca7b2ab0a">
+    <name>НормаЧасы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Норма-часы</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="053473c2-6dcf-48ce-8a58-34e3cddd6aa6">
+    <producedTypes>
+      <objectType typeId="361a987f-1c1e-4a1c-99fe-86c27e375f21" valueTypeId="69c8b016-b0ad-4398-9f5e-65218746a508"/>
+      <rowType typeId="a45bcac2-9435-4453-a23d-e113e71ad70d" valueTypeId="f8fdef86-5c19-46d2-8873-fb18f05469b7"/>
+    </producedTypes>
+    <name>Должности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Должности</value>
+    </synonym>
+    <attributes uuid="065113ff-f685-4561-a5e6-cae382573a19">
+      <name>Должность</name>
+      <synonym>
+        <key>ru</key>
+        <value>Должность</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Должности</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="b1c4c064-78d9-45a8-a1c4-9cc3fd3cc532">
+    <producedTypes>
+      <objectType typeId="6d597012-2e2c-4b1f-a5b1-780aadeed913" valueTypeId="e21d4ee1-10ff-4dfd-bd0d-fdd480e7fb29"/>
+      <rowType typeId="d3bf9aee-f2d7-4971-9af2-93b60c2692b7" valueTypeId="f98880a9-c970-4b39-8c60-533ab429d004"/>
+    </producedTypes>
+    <name>Материалы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материалы</value>
+    </synonym>
+    <attributes uuid="2744bf2f-9ec1-4dd0-8d1b-8b79fb385e31">
+      <name>Автодеталь</name>
+      <synonym>
+        <key>ru</key>
+        <value>Автодеталь</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Автодетали</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="b3723961-c270-4819-91ef-e0633b5560b2">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
 </mdclass:Catalog>

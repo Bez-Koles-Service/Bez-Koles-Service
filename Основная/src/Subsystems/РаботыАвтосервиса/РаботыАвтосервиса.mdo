@@ -18,4 +18,6 @@
   <content>InformationRegister.СтоимостьМатериалов</content>
   <content>Catalog.Автодетали</content>
   <content>Document.Калькуляция</content>
+  <content>Catalog.Должности</content>
+  <content>Role.Администратор</content>
 </mdclass:Subsystem>
