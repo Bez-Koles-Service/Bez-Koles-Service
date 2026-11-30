@@ -21,4 +21,10 @@
   <content>Catalog.Должности</content>
   <content>Role.Администратор</content>
   <content>Document.ЗаписьНаРемонт</content>
+  <content>Document.ЗаказНаряд</content>
+  <content>Enum.ТипВладельца</content>
+  <content>Enum.СтатусыЗаказНаряда</content>
+  <content>Role.МастерПриемщик</content>
+  <content>Role.Механик</content>
+  <content>Role.Бухгалтер</content>
 </mdclass:Subsystem>

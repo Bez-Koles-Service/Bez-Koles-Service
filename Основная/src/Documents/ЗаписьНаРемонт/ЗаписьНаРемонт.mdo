@@ -25,6 +25,7 @@
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
   <defaultObjectForm>Document.ЗаписьНаРемонт.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.ЗаписьНаРемонт.Form.ФормаСписка</defaultListForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="74f6ae03-ddf5-4e7a-b0fe-19e40fecb831">
@@ -161,6 +162,13 @@
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="db4189ea-121d-4cea-bc9c-3f23c9013e9b">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
   </forms>
   <tabularSections uuid="7c11865e-5bad-497e-be22-26345ec1b99e">
     <producedTypes>
