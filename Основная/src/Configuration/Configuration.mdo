@@ -54,6 +54,7 @@
   <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.Должности</catalogs>
   <documents>Document.Калькуляция</documents>
+  <documents>Document.ЗаписьНаРемонт</documents>
   <enums>Enum.ТипВладельца</enums>
   <informationRegisters>InformationRegister.СтоимостьНормаЧаса</informationRegisters>
   <informationRegisters>InformationRegister.СтоимостьМатериалов</informationRegisters>
