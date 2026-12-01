@@ -623,6 +623,10 @@
         <dataPath xsi:type="form:DataPath">
           <segments>Объект.Работы.НаименованиеРаботы</segments>
         </dataPath>
+        <handlers>
+          <event>OnChange</event>
+          <name>РаботыНаименованиеРаботыПриИзменении</name>
+        </handlers>
         <extendedTooltip>
           <name>РаботыНаименованиеРаботыРасширеннаяПодсказка</name>
           <id>38</id>

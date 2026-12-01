@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b6bf05e-6c3a-42c4-ad5d-896667062009">
+  <producedTypes>
+    <refType typeId="bd744411-f1df-462f-96e9-c3f76f2e2e53" valueTypeId="82b26e62-2737-4f01-8893-bfd7e5d43da2"/>
+    <listType typeId="5210c608-74c6-4367-9e1b-1abe73295ad3" valueTypeId="aa90a924-00fe-4f08-9619-aa5600428de5"/>
+    <managerType typeId="191ab131-5a01-4e2e-a200-20db34737d50" valueTypeId="99a88fad-c0c1-4692-be9b-4c4bf59edf69"/>
+  </producedTypes>
+  <name>СтатусыЗаказНаряда</name>
+  <synonym>
+    <key>ru</key>
+    <value>Статусы заказ-наряда</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="44ed60ab-ee1f-409a-b8b0-63566663e03c">
+    <name>Приемка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приемка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a77facab-850e-4d03-8793-e70b389cc7bf">
+    <name>ВРаботе</name>
+    <synonym>
+      <key>ru</key>
+      <value>В работе</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1c3984e2-334b-446d-b2c3-9a48effedf61">
+    <name>ЗавершеныРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершены работы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cd56a566-cc8d-4beb-9ecb-d68136d6a417">
+    <name>ОжидаетОплаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидает оплаты</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="bd9a5fd0-d1ca-4a3d-ad5b-e8c3d4cd0750">
+    <name>Закрыт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Закрыт</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

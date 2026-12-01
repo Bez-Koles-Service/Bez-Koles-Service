@@ -55,7 +55,9 @@
   <catalogs>Catalog.Должности</catalogs>
   <documents>Document.Калькуляция</documents>
   <documents>Document.ЗаписьНаРемонт</documents>
+  <documents>Document.ЗаказНаряд</documents>
   <enums>Enum.ТипВладельца</enums>
+  <enums>Enum.СтатусыЗаказНаряда</enums>
   <informationRegisters>InformationRegister.СтоимостьНормаЧаса</informationRegisters>
   <informationRegisters>InformationRegister.СтоимостьМатериалов</informationRegisters>
 </mdclass:Configuration>
