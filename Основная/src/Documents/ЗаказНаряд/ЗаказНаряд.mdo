@@ -122,6 +122,21 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="7b3b162d-2472-4887-b9a5-4e04eac003e4">
+    <name>ЗаписьНаРемонт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Запись на ремонт</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаписьНаРемонт</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="307df380-1651-4abf-9f90-6ff5ec19b1fa">
     <name>ФормаДокумента</name>
     <synonym>

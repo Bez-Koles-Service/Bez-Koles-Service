@@ -28,4 +28,5 @@
   <content>Role.Механик</content>
   <content>Role.Бухгалтер</content>
   <content>Catalog.Организации</content>
+  <content>DataProcessor.МониторЗаписи</content>
 </mdclass:Subsystem>

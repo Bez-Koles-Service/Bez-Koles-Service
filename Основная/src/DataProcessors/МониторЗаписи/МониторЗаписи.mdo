@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d62f7bb2-d296-4de9-9dca-7fe496cd7117">
+  <producedTypes>
+    <objectType typeId="338f4380-0207-47ce-9820-ea7434726973" valueTypeId="bcc1eeec-c41c-4c39-88cb-8e6fae90b085"/>
+    <managerType typeId="68ab61ed-aa01-47f6-8b57-b4698102c9ab" valueTypeId="2fcca91d-27f8-4130-b57a-d8d39083ee16"/>
+  </producedTypes>
+  <name>МониторЗаписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Монитор записи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.МониторЗаписи.Form.Форма</defaultForm>
+  <attributes uuid="cc56de53-f929-46ee-afd6-be4b983e2338">
+    <name>ВремяНаЭкране</name>
+    <synonym>
+      <key>ru</key>
+      <value>Время на экране</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="d67e3f43-678b-4fd7-8885-3326b56a6ba4">
+    <producedTypes>
+      <objectType typeId="9b4642a0-c0e1-4eb6-b356-9ab520d1bbfc" valueTypeId="45de6f81-5c6b-419b-a5b4-ab2bc84f6d8b"/>
+      <rowType typeId="3b99c14b-2fda-4093-83dd-c376a9e31fea" valueTypeId="c19ebfb4-438b-47bf-8161-0176eaa3d880"/>
+    </producedTypes>
+    <name>СписокЗаписей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список записей</value>
+    </synonym>
+    <attributes uuid="fa5bd2d3-219e-4b57-96a1-d9416e0a1398">
+      <name>Время</name>
+      <synonym>
+        <key>ru</key>
+        <value>Время</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>5</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="b7ec7f84-311a-4a2b-8afa-f7eea0b15d6e">
+      <name>Клиент</name>
+      <synonym>
+        <key>ru</key>
+        <value>Клиент</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="8f8f33ce-3092-4bdc-9903-2a70b0f3728e">
+      <name>ГосномерМодель</name>
+      <synonym>
+        <key>ru</key>
+        <value>Госномер модель</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+    <attributes uuid="f39cfb06-e535-4132-92af-f8712cc3803c">
+      <name>Статус</name>
+      <synonym>
+        <key>ru</key>
+        <value>Статус</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="1188c777-7629-4e32-95bd-9b32a62f11a4">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>
