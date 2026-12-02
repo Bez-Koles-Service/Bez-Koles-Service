@@ -107,6 +107,21 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="16dcc502-6e13-4de8-8141-6c35377b5747">
+    <name>МастерПриемщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мастер-приемщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="307df380-1651-4abf-9f90-6ff5ec19b1fa">
     <name>ФормаДокумента</name>
     <synonym>

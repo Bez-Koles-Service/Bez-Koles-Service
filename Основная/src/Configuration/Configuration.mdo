@@ -53,6 +53,7 @@
   <catalogs>Catalog.Работы</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <catalogs>Catalog.Должности</catalogs>
+  <catalogs>Catalog.Организации</catalogs>
   <documents>Document.Калькуляция</documents>
   <documents>Document.ЗаписьНаРемонт</documents>
   <documents>Document.ЗаказНаряд</documents>

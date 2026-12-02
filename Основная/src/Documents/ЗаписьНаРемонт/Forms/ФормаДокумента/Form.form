@@ -966,6 +966,10 @@
         <dataPath xsi:type="form:DataPath">
           <segments>Объект.Запчасти.ДетальКлиента</segments>
         </dataPath>
+        <handlers>
+          <event>OnChange</event>
+          <name>ЗапчастиДетальКлиентаПриИзменении</name>
+        </handlers>
         <extendedTooltip>
           <name>ЗапчастиДетальКлиентаРасширеннаяПодсказка</name>
           <id>136</id>
