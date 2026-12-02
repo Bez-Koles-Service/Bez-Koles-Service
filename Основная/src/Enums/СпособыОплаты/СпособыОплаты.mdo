@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="413b6ab3-0b81-4630-84dc-f3e1d85c2110">
+  <producedTypes>
+    <refType typeId="7ecb60fd-49c0-4183-be62-d8bf14d3c612" valueTypeId="36fff227-8b96-4f56-987f-7300df94b77e"/>
+    <listType typeId="39bb1c5d-6f81-415d-96ec-7e1264f26ac8" valueTypeId="8f51cd89-6eb6-40ee-b635-f1e832a2a670"/>
+    <managerType typeId="c55b6407-fe2c-442f-82db-e4932a51cd0d" valueTypeId="d93f5aa8-aaba-4964-8600-7a7f3126d120"/>
+  </producedTypes>
+  <name>СпособыОплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способы оплаты</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="105ae3ee-b43c-4cce-bafb-3370becd7bcc">
+    <name>Наличные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличные</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6a85b2b1-6415-48f3-9ece-c6aac384dd1a">
+    <name>БанковскийПеревод</name>
+    <synonym>
+      <key>ru</key>
+      <value>Банковский перевод</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9680aaa6-d63b-4af9-916a-8c94d7b9683f">
+    <name>ОплатаКартой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата картой</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

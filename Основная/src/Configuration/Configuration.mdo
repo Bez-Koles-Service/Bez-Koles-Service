@@ -57,8 +57,10 @@
   <documents>Document.Калькуляция</documents>
   <documents>Document.ЗаписьНаРемонт</documents>
   <documents>Document.ЗаказНаряд</documents>
+  <documents>Document.Оплата</documents>
   <enums>Enum.ТипВладельца</enums>
   <enums>Enum.СтатусыЗаказНаряда</enums>
+  <enums>Enum.СпособыОплаты</enums>
   <dataProcessors>DataProcessor.МониторЗаписи</dataProcessors>
   <informationRegisters>InformationRegister.СтоимостьНормаЧаса</informationRegisters>
   <informationRegisters>InformationRegister.СтоимостьМатериалов</informationRegisters>

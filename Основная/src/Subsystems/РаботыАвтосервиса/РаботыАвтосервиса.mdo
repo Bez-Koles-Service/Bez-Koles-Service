@@ -29,4 +29,5 @@
   <content>Role.Бухгалтер</content>
   <content>Catalog.Организации</content>
   <content>DataProcessor.МониторЗаписи</content>
+  <content>Document.Оплата</content>
 </mdclass:Subsystem>
