@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="a26e98b5-0def-416e-8b81-738e40ce18fe" xmlns:core="http://g5.1c.ru/v8/dt/mcore">
+  <producedTypes>
+    <objectType typeId="d71bb03d-d81b-45a6-9000-b615c6bac982" valueTypeId="1584d046-d64e-46db-ba56-b0eb0588a937" />
+    <refType typeId="81cacfb3-79f6-4ff2-909c-7c7e8091163b" valueTypeId="c91f3ed9-80cc-42d6-af8d-2c3e81bec0b5" />
+    <selectionType typeId="3df3513b-9185-4ae3-b2e2-57dfd53c5a27" valueTypeId="a3f644e8-364c-4d5e-8144-27bac088389d" />
+    <listType typeId="27ccc6a1-0786-4dc8-a70d-0bba43f0db4c" valueTypeId="9c5611cd-4010-4a52-873f-d439808e0d4d" />
+    <managerType typeId="aadd120a-3e05-4011-bf1e-46eb0666987c" valueTypeId="62cf2d22-ed28-496f-8d8b-063f074ff013" />
+  </producedTypes>
+  <name>ОтчетБанкаЭквайера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет банка эквайера</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ОтчетБанкаЭквайера.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ОтчетБанкаЭквайера.Form.ФормаДокумента</defaultObjectForm>
+  <posting>Allow</posting>
+  <registerRecords>AccumulationRegister.РасчетыПоЭквайрингу</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="84e47f83-7b15-403e-bfc1-5402acd3cd6d">
+    <name>Оплата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оплата</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Оплата</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fillValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="45cb8278-b50c-42e4-af84-04047036ef10">
+    <name>СуммаОплаты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма оплаты</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fillValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="cf354fe3-4ceb-4eb8-8ebd-edc23de616ca">
+    <name>КомиссияБанка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комиссия банка</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fillValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="b2d3c7d6-4f9d-46d2-be3d-a950f9da04fe">
+    <name>СуммаПоступления</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма поступления</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fillValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="87203ab6-3f6d-4814-90dd-90902c12790d">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Document>

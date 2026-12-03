@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mdclass:AccumulationRegister xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" uuid="ed6a2367-a479-4140-91a0-da6dc856c539" xmlns:core="http://g5.1c.ru/v8/dt/mcore">
+  <producedTypes>
+    <selectionType typeId="8096fa8a-13e0-45fb-8d29-d63722ac6855" valueTypeId="3dfa8000-8412-4e99-bdfe-a099a48163c7" />
+    <listType typeId="dba87166-be0e-4233-95a5-72ba8cd2afb2" valueTypeId="5bb7c179-abd7-4fcb-846a-20e5b4e436f7" />
+    <managerType typeId="aac7c5e3-b83b-41d8-847f-e5215f6530ac" valueTypeId="2b6c298d-870d-48d2-a46e-f258ca1c414e" />
+    <recordSetType typeId="cdbf14bb-f0f2-4c74-86d1-0c50c4134c87" valueTypeId="07510ae7-63e0-4e16-b4ed-dd5d716210ec" />
+    <recordKeyType typeId="7bff0f9e-1d42-4c79-9c18-20d08e234291" valueTypeId="b568996a-8a63-489f-9638-67c00d6a5305" />
+    <recordType typeId="c343c9bd-2ee3-4f7c-852f-386b782ba2d9" valueTypeId="f63bb800-f236-454e-8d35-2a07cdc3983f" />
+  </producedTypes>
+  <name>ОстаткиМатериалов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки материалов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="af5fe765-591d-4050-aa95-faedbdf114a0">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+  </resources>
+  <dimensions uuid="70bf903c-6cc5-4e5a-b148-09d229dc3420">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Материалы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue" />
+    <maxValue xsi:type="core:UndefinedValue" />
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue" />
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:AccumulationRegister>
