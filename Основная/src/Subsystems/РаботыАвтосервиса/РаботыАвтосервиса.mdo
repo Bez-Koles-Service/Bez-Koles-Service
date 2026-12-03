@@ -30,4 +30,9 @@
   <content>Catalog.Организации</content>
   <content>DataProcessor.МониторЗаписи</content>
   <content>Document.Оплата</content>
+  <content>Document.ПриходМатериалов</content>
+  <content>Document.РасходМатериалов</content>
+  <content>Document.ОтчетБанкаЭквайера</content>
+  <content>AccumulationRegister.ОстаткиМатериалов</content>
+  <content>AccumulationRegister.РасчетыПоЭквайрингу</content>
 </mdclass:Subsystem>
