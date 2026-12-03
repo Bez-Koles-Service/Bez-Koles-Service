@@ -35,4 +35,6 @@
   <content>Document.ОтчетБанкаЭквайера</content>
   <content>AccumulationRegister.ОстаткиМатериалов</content>
   <content>AccumulationRegister.РасчетыПоЭквайрингу</content>
+  <content>Report.ОтчетОПродажах</content>
+  <content>Report.ОтчетПоОстаткамМатериалов</content>
 </mdclass:Subsystem>

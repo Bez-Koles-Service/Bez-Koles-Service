@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="65df6227-185e-459a-a625-ab49802804bc">
+  <producedTypes>
+    <objectType typeId="38d09d9a-50b3-4c4c-9f13-70334e49a546" valueTypeId="da9da15c-a611-4ddc-8b39-0997accbe80b"/>
+    <managerType typeId="2b7c9bfe-e813-4d93-a7c2-7275deeabb07" valueTypeId="19d9d2c1-f604-4919-9885-2dce78399bb9"/>
+  </producedTypes>
+  <name>ОтчетПоОстаткамМатериалов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по остаткам материалов</value>
+  </synonym>
+  <comment>Пункт 17. Отчет об остатках и движении материалов за период.</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОтчетПоОстаткамМатериалов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="1481f6c2-4c75-4314-9736-04a5ffc76163">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <comment>Схема формирования отчета по остаткам материалов</comment>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

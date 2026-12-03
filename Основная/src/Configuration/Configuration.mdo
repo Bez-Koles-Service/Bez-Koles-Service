@@ -64,6 +64,8 @@
   <enums>Enum.ТипВладельца</enums>
   <enums>Enum.СтатусыЗаказНаряда</enums>
   <enums>Enum.СпособыОплаты</enums>
+  <reports>Report.ОтчетОПродажах</reports>
+  <reports>Report.ОтчетПоОстаткамМатериалов</reports>
   <dataProcessors>DataProcessor.МониторЗаписи</dataProcessors>
   <informationRegisters>InformationRegister.СтоимостьНормаЧаса</informationRegisters>
   <informationRegisters>InformationRegister.СтоимостьМатериалов</informationRegisters>
