@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="575a14ec-d417-4460-800e-1d0440600249">
+  <producedTypes>
+    <objectType typeId="15591ade-7dc3-4819-8e9d-881921dc2df1" valueTypeId="abf68812-8f17-430e-8908-f9231744b685"/>
+    <managerType typeId="04cad9ab-82a5-46d2-bcab-c56eb66513b5" valueTypeId="d4670698-1ae3-47ca-b476-48549c907fd1"/>
+  </producedTypes>
+  <name>ОтчетОПродажах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет о продажах</value>
+  </synonym>
+  <comment>Пункт 16. Отчет об оказанных услугах в разрезе механиков.</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОтчетОПродажах.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="7f5876c9-7ea0-4e18-91c8-4ea4441c0fdd">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <comment>Схема формирования отчета о продажах</comment>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
